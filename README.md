@@ -99,3 +99,7 @@ To swap in a real vector database (e.g. Supabase/Postgres with `pgvector`, Pinec
 ## Content & copyright
 
 Article text is scraped from ilpost.it for retrieval purposes. The demo database ships only short, truncated excerpts. If you build a full corpus with the `retrieval/` scripts, keep it local/private — do not redistribute scraped article text, and respect ilpost.it's terms of service.
+
+## License
+
+The code is released under the [MIT License](LICENSE). It does not cover article content from ilpost.it, which remains the property of its owners.
