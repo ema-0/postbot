@@ -8,3 +8,5 @@ dist/
 CLAUDE.md
 
 retrieval/articles.db
+.DS_Store
+AGENTS.md
